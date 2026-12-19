@@ -1,8 +1,8 @@
 {
-  "version": "8.0.24",
-  "display": "8.0.24",
-  "sha256": "a8877125bdbef0711dd1ad347b2153f4bb0d1c2e55d895006e16b4ef68bbd2e2",
+  "version": "8.0.25",
+  "display": "8.0.25",
+  "sha256": "bc0537acd5d05df5745ee55498ad7d69b02c59f8f3a544e10debb12eceef1ffd",
   "min_supported": "7.2.10",
   "mandatory": true,
-  "notes": "New AutoFish script in Farming: it presses the bite letter and casts again for you while ARK is the window in front. Press F1 in game to stop it."
+  "notes": "Removed Simple Shotgun from the Gacha vault keep list (Pump-Action Shotgun is still kept). Fixed Gacha vault retry so kept items are always transferred even if the vault opens on a retry. Added resource protection before Drop All so Element Dust and Black Pearls are not dropped on the floor (retries dedi deposit and alerts Discord if they remain)."
 }
